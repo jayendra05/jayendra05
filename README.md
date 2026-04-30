@@ -1,6 +1,6 @@
 # 💫 About Me:
 Hi, I'm Jayendra 👋<br><br>☁️ Cloud Engineer | Infrastructure & Automation Engineer  <br>⚙️ AWS • Azure • Terraform • Docker • Python • PowerShell<br><br> 💫 About Me<br><br>- 🔭 Building scalable cloud and automation systems<br>- ☁️ Experienced with AWS & Azure cloud infrastructure<br>- ⚙️ Strong focus on Infrastructure as Code using Terraform<br>- 🐳 Containerizing and deploying applications with Docker<br>- 🤖 Automating workflows using Python & PowerShell<br>- 💬 Ask me about Cloud Architecture, DevOps, and Automation<br>- ⚡ I enjoy building systems that run with minimal human intervention<br><br> ☁️ Cloud & DevOps Stack<br><br>- AWS (EC2, S3, IAM, Lambda, VPC)<br>- Microsoft Azure (VMs, App Services, Cloud Infrastructure)<br>- Terraform (Infrastructure as Code)<br>- Docker (Containerization)<br>- CI/CD Concepts<br><br>💻 Scripting & Automation<br><br>- Python (automation, APIs, cloud scripts)<br>- PowerShell (Windows automation, system tasks)<br><br> 🚀 Focus Areas<br><br>- Cloud Infrastructure Design<br>- Infrastructure as Code (Terraform)<br>- Automation & Scripting<br>- Containerized Deployments<br>- DevOps Workflows<br>
-
+ 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jayendra-mishra-166471197/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jayendra05mishra@gmail.com) 
